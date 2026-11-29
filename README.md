@@ -7,4 +7,4 @@ https://daspider.github.io/guru/
 
 Customize: 
 
-daspider.github.io/guru/?First line error message&Second line%20error code
+daspider.github.io/guru/?First line error message&Second line error code
